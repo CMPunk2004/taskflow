@@ -1,0 +1,38 @@
+.page { display: flex; flex-direction: column; gap: 1.5rem; }
+.pageHeader {}
+.pageTitle { margin: 0; font-size: 1.75rem; font-weight: 800; color: #1e293b; }
+.pageSubtitle { margin: 0.25rem 0 0; font-size: 0.875rem; color: #64748b; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+
+.projectCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.projectHeader { display: flex; justify-content: space-between; align-items: flex-start; }
+.projectName { margin: 0; font-size: 1rem; font-weight: 700; color: #1e3a5f; line-height: 1.4; }
+.pct { font-size: 1.5rem; font-weight: 800; color: #2563eb; }
+
+.progressBar { height: 8px; background: #e2e8f0; border-radius: 4px; overflow: hidden; }
+.progressFill { height: 100%; background: linear-gradient(90deg, #2563eb, #60a5fa); border-radius: 4px; transition: width 0.5s ease; }
+
+.stats { display: flex; flex-direction: column; gap: 0.4rem; }
+.stat { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #475569; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+.empty { font-size: 0.85rem; color: #94a3b8; margin: 0; }
+
+.note {
+  font-size: 0.85rem;
+  color: #64748b;
+  background: #f0f9ff;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border-left: 3px solid #38bdf8;
+}
